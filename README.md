@@ -1,3 +1,5 @@
+
+
 # Ground Filtering
 
 **--INFORMATION**
@@ -16,7 +18,10 @@ The basic architectures and ideas are inspired by this article (its related code
 
 **--HOW TO USE**
 
-It's a cmake project, in principle, it can run on all platforms if everything goes fine. Use the source code to build the project and run it.
+It's a CMake project located in the `cpp/` directory. You can build and run it with the following commands:
+```bash
+mkdir build && cd build && cmake .. && make
+```
 
 **--EXAMPLE**
 
@@ -41,9 +46,3 @@ The output files are in **_data_** folder. The names of generated files are in: 
 **--ADJUSTMENT**
 
 Modify input file and parameters: enter into **_data/params.json_**.
-
-
-
-
-
-
